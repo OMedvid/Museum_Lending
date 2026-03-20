@@ -40,7 +40,7 @@ The project presents a modern and clean interface for a cultural space, includin
 
 ## Design Reference
 
-- [Figma Design]([https://www.figma.com/](https://www.figma.com/design/cRBCqE06cDrY3s4jX7h3iY/%D0%9D%D0%90%D0%9C%D0%A3--Edit-?node-id=0-1&p=f&t=lIt2dMNxeHbbh2Mt-0))
+[Figma Design](https://www.figma.com/design/cRBCqE06cDrY3s4jX7h3iY/%D0%9D%D0%9E%D0%9C%D0%A3--Edit-?node-id=0-1&p=f&t=1It2dMNxeHbbn2Mt-0)
 
 ---
 
